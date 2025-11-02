@@ -1,0 +1,7 @@
+{
+  "name": "AI Trip Planner Pro",
+  "description": "An intelligent trip planner that crafts detailed, personalized travel itineraries by leveraging Gemini AI. Answer a few simple questions to receive comprehensive plans including hotel recommendations, transportation options, and day-by-day activities.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
